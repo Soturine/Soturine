@@ -132,6 +132,24 @@ Ferramenta Python e Agent Skill que **audita a qualidade da evidência dos teste
 
 ---
 
+### 📋 Product Backlog Designer (PBD) — Backlogs rastreáveis a partir de requisitos
+
+[![Release](https://img.shields.io/github/v/release/Soturine/product-backlog-designer?sort=semver&style=flat-square&label=release)](https://github.com/Soturine/product-backlog-designer/releases)
+[![License](https://img.shields.io/badge/license-Apache--2.0-2ea44f?style=flat-square)](https://github.com/Soturine/product-backlog-designer/blob/main/LICENSE)
+
+Agent Skill e runtime determinístico em Python para **transformar requisitos e documentos em backlogs de produto rastreáveis, revisáveis e acionáveis**.
+
+- Geração, auditoria, comparação, refinamento e evolução de **Épicos, Features, User Stories, critérios de aceitação, Tasks e dependências**, com rastreabilidade às fontes
+- Planejamento de sprints por capacidade, responsáveis e dependências, com identificação de dúvidas bloqueantes e prontidão para desenvolvimento
+- Arquitetura **agent-first, local-first e runtime-verified**, com 18 gates de qualidade, revisão semântica e evidências explícitas de limites
+- Relatório HTML offline em PT-BR/EN/ES, exportação JSON/Markdown/CSV/XLSX e pacote local para Azure DevOps; **publicação apenas simulada (mock), sem integração live com Azure DevOps ou Jira**
+- Handoff para o **Functional Test Designer (FTD)**, com mapeamento dos casos de teste aos IDs do backlog
+- **v0.9.0:** release inicial com qualificação condicional e limitações documentadas; não garante cobertura semântica integral dos requisitos
+
+🔗 [Repositório](https://github.com/Soturine/product-backlog-designer) • [Release v0.9.0](https://github.com/Soturine/product-backlog-designer/releases/tag/v0.9.0) • [Guia PT-BR](https://github.com/Soturine/product-backlog-designer/blob/main/README.pt-BR.md) • [Exemplos de relatórios](https://github.com/Soturine/product-backlog-designer/tree/main/examples/reports) • [Evidências](https://github.com/Soturine/product-backlog-designer/blob/main/docs/evidence/v0.9.0.md)
+
+---
+
 ### 🧪 Functional Test Designer — Casos de teste funcionais rastreáveis
 
 [![Release](https://img.shields.io/github/v/release/Soturine/functional-test-designer?sort=semver&style=flat-square&label=release)](https://github.com/Soturine/functional-test-designer/releases)
