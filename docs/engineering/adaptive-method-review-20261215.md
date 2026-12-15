@@ -20,3 +20,7 @@ Before material discovery, development, audit, correction or promotion inspect a
 ## Research leads (recheck at adoption)
 - https://www.w3.org/WAI/test-evaluate/
 - https://csrc.nist.gov/Projects/ssdf
+
+## Portfolio evidence review (NOT_RUN)
+
+Treat profile claims as publication claims, not implementation tests. For one representative project link, independently inspect the intended public release/tag and compare status text with its actual artifact. A linked repository with planned functionality must not be described as delivered; private or unavailable evidence is not proof of public capability. Accept different accurate wording, inspect rendered links, headings, mobile/keyboard reading order and accessible alternatives, and retain known limitations. Compare current presentation with a small correction instead of introducing a workflow. No personal data, private links, public profile claims or deployment changed by this review. [W3C WAI](https://www.w3.org/WAI/test-evaluate/).
