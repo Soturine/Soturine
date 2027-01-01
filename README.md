@@ -4,7 +4,7 @@
 
 ### Analista de Desenvolvimento | Técnico em Mecatrônica | Graduando em Engenharia da Computação
 
-**Python • Django • FastAPI • TypeScript • React • QA/QE • IA Aplicada • Android • IoT • DevTools**
+**Backend & Full Stack · Quality Engineering · IA aplicada · Automação**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Rafael%20Ryan%20Souza-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rafaelryansouza/)
 
@@ -16,7 +16,7 @@
 
 Sou **Técnico em Mecatrônica**, graduando em **Engenharia da Computação na UNIVAP** e atuo como **Analista de Desenvolvimento**. Desenvolvimento de software, sistemas embarcados e automação são áreas que conecto em projetos independentes.
 
-Meu foco atual está em **Python/Django, backend e produtos full stack**, ferramentas de engenharia e qualidade de software, agentes de IA com evidência verificável e soluções Android/IoT. Trabalho com requisitos, arquitetura, implementação, testes, diagnóstico, documentação e evolução de sistemas — distinguindo funcionalidades entregues de protótipos e pesquisa.
+Meu foco está em **Python/Django, backend, produtos full stack e engenharia de qualidade**. Desenvolvo também ferramentas para agentes de IA, aplicações Android, computação gráfica e automação industrial. Meus projetos percorrem requisitos, arquitetura, implementação, testes, documentação e evolução, com atenção à rastreabilidade e à diferença entre o que foi implementado, testado e ainda está em pesquisa.
 
 ---
 
@@ -40,248 +40,272 @@ Meu foco atual está em **Python/Django, backend e produtos full stack**, ferram
 
 ## 🚀 Projetos principais
 
-### 💼 SotuHire — Copiloto de carreira local-first com aprovação humana
+Produtos e ferramentas autorais públicos, com releases, demonstrações e evidências de engenharia quando disponíveis.
 
-[![Release](https://img.shields.io/github/v/release/Soturine/SotuHire?sort=semver&style=flat-square&label=release)](https://github.com/Soturine/SotuHire/releases)
-[![CI](https://github.com/Soturine/SotuHire/actions/workflows/ci.yml/badge.svg)](https://github.com/Soturine/SotuHire/actions/workflows/ci.yml)
-[![License](https://img.shields.io/badge/license-Apache--2.0-2ea44f?style=flat-square)](https://github.com/Soturine/SotuHire/blob/main/LICENSE)
+### 💼 SotuHire — Copiloto de carreira baseado em evidências
 
-Plataforma full stack que reúne perfil, currículo, evidências, oportunidades e candidaturas, com **ações propostas por IA sujeitas à aprovação humana**.
+[![Release](https://img.shields.io/badge/release-v2.4.1-2ea44f?style=flat-square)](https://github.com/Soturine/SotuHire/releases/tag/v2.4.1) [![CI](https://github.com/Soturine/SotuHire/actions/workflows/ci.yml/badge.svg)](https://github.com/Soturine/SotuHire/actions/workflows/ci.yml)
 
-- **Evidence Inbox + Evidence Graph** tipados, proveniência e estados de revisão
-- **Career Copilot + Next Best Actions** com prévia, impacto, aprovação, auditoria e desfazer alterações
-- **Resume Studio, Application Lab, Tracker** e extensão Chrome com Local Companion
-- **FastAPI/Pydantic + React/TypeScript + SQLite**; IA externa opcional e privacidade por padrão
-- Testes backend, integração/E2E cross-browser, CodeQL e geração de evidências de segurança
+Plataforma **local-first** para comparar vagas com a experiência real de uma pessoa, preparar currículos e acompanhar candidaturas, sem conta e sem envio automático.
 
-🔗 [Repositório](https://github.com/Soturine/SotuHire) • [Release v2.0](https://github.com/Soturine/SotuHire/releases/tag/v2.0) • [Documentação](https://soturine.github.io/SotuHire/)
+- Perfil, Evidence Graph, importação de documentos, comparação de requisitos e preparação de currículo em PDF/DOCX.
+- Copilot com propostas revisáveis, aprovações, histórico, extensão Chromium/Edge e análise sem IA quando possível.
+- A linha 2.4 substitui pontuações genéricas por **requisitos comprovados**, com trechos do currículo, contradições e lacunas explícitas; a 2.4.1 alinha as métricas e corrige a atualização da lista.
+
+🔗 [Repositório](https://github.com/Soturine/SotuHire) · [Demo](https://soturine.github.io/SotuHire/demo/dashboard/) · [Tour PT-BR](https://soturine.github.io/SotuHire/tour/) · [Tour EN](https://soturine.github.io/SotuHire/en/tour/) · [Roadmap](https://github.com/Soturine/SotuHire/blob/main/docs/01-product/roadmap.md)
 
 ---
 
-### 🩺 Prescripta — Medication Safety, Evidence Intelligence e Research & RWE
+### 🩺 Prescripta — Segurança de medicamentos e inteligência clínica educacional
 
-[![Release](https://img.shields.io/github/v/release/Soturine/Prescripta?sort=semver&style=flat-square&label=release)](https://github.com/Soturine/Prescripta/releases)
-[![CI](https://github.com/Soturine/Prescripta/actions/workflows/ci.yml/badge.svg)](https://github.com/Soturine/Prescripta/actions/workflows/ci.yml)
-[![Security](https://github.com/Soturine/Prescripta/actions/workflows/security.yml/badge.svg)](https://github.com/Soturine/Prescripta/actions/workflows/security.yml)
+[![Release](https://img.shields.io/badge/release-v1.8.0-2ea44f?style=flat-square)](https://github.com/Soturine/Prescripta/releases/tag/v1.8.0) [![CI](https://github.com/Soturine/Prescripta/actions/workflows/ci.yml/badge.svg)](https://github.com/Soturine/Prescripta/actions/workflows/ci.yml) [![Security](https://github.com/Soturine/Prescripta/actions/workflows/security.yml/badge.svg)](https://github.com/Soturine/Prescripta/actions/workflows/security.yml)
 
-Plataforma **educacional e demonstrativa de healthtech**, organizada em três pilares, com dados fictícios, rastreabilidade e revisão humana.
+Plataforma educacional de healthtech que confere prescrições fictícias, explica as regras utilizadas e registra lacunas sem delegar decisões clínicas à IA.
 
-- **Medication Safety:** regras determinísticas de dose, alertas, reconciliação e revisão farmacêutica
-- **Evidence Intelligence:** fontes versionadas, proveniência e relatórios auditáveis
-- **Research & RWE:** dados sintéticos, coortes agregadas e análise de qualidade de dados
-- **FastAPI + React + PostgreSQL/Alembic**, controle de acesso, trilhas de auditoria e interoperabilidade **FHIR/OMOP parcial e demonstrativa**
-- **v1.1.0:** correções verificadas de autorização, consistência de decisões, sessões, concorrência, segurança e testes de mutação, com auditoria documentada
+- Medication Safety, Evidence Intelligence e Research & RWE: regras versionadas, revisão de documentos, relatórios auditáveis e coortes sintéticas.
+- Workflows profissionais, controle de acesso, FastAPI/React/PostgreSQL e interoperabilidade demonstrativa FHIR R4, OMOP e CDS Hooks.
+- A versão 1.8.0 adiciona espanhol, perfis por país, conexões autorizadas entre sistemas, ensaio de implantação HTTPS, backup criptografado e restauração.
 
-> **Limite:** não é dispositivo médico, não possui validação clínica/regulatória e não deve ser usado em atendimento ou decisões médicas reais.
+> **Limite:** somente dados fictícios. Não é dispositivo médico, não possui validação clínica/regulatória e não deve ser usado em atendimento real.
 
-🔗 [Repositório](https://github.com/Soturine/Prescripta) • [Release v1.1.0](https://github.com/Soturine/Prescripta/releases/tag/v1.1.0) • [Auditoria](https://github.com/Soturine/Prescripta/tree/main/docs/audits/2026-11-prescripta-assurance)
+🔗 [Repositório](https://github.com/Soturine/Prescripta) · [Demo](https://soturine.github.io/Prescripta/demo/) · [Site](https://soturine.github.io/Prescripta/) · [Roadmap](https://github.com/Soturine/Prescripta/blob/main/docs/product/roadmap.md)
 
 ---
-
-### 🚆 SotuRail — Engenharia verificável para agentes de IA
-
-[![npm](https://img.shields.io/npm/v/soturail?style=flat-square)](https://www.npmjs.com/package/soturail)
-[![CI](https://github.com/Soturine/soturail/actions/workflows/ci.yml/badge.svg)](https://github.com/Soturine/soturail/actions/workflows/ci.yml)
-[![License](https://img.shields.io/badge/license-Apache--2.0-2ea44f?style=flat-square)](https://github.com/Soturine/soturail/blob/main/LICENSE)
-
-Ferramenta **local-first** para manter verificáveis o contexto, os contratos e as evidências de fluxos de desenvolvimento assistidos por agentes.
-
-- **Workspace identity, capability registry e change contracts** para delimitar escopo e mudanças
-- **Authority/Readiness Gates**: distingue propostas da IA de evidências atuais e verificadas
-- **Proveniência, freshness, fingerprints e artefatos reproduzíveis** para decisões auditáveis
-- **TypeScript/Node.js, CLI e MCP**; não executa shell arbitrário como função principal
-- **v1.6.1 publicada no npm:** correções obtidas por uso real em projetos e com agentes, incluindo o tratamento de fingerprints e workspace sem Git
-
-🔗 [Repositório](https://github.com/Soturine/soturail) • [Release v1.6.1](https://github.com/Soturine/soturail/releases/tag/v1.6.1) • [npm](https://www.npmjs.com/package/soturail)
-
----
-
-### 🎨 GLSketch Studio — Editor visual OpenGL com código bidirecional
-
-[![Release](https://img.shields.io/github/v/release/Soturine/glsketch-studio?sort=semver&style=flat-square&label=release)](https://github.com/Soturine/glsketch-studio/releases)
-[![License](https://img.shields.io/badge/license-MIT-2ea44f?style=flat-square)](https://github.com/Soturine/glsketch-studio/blob/main/LICENSE)
-
-Editor desktop 2D que permite **desenhar visualmente e editar o código Python/PyOpenGL nos dois sentidos**.
-
-- Canvas **QOpenGLWidget + PyOpenGL** com seleção, formas, zoom, pan, rotação e edição por vértices
-- Camadas, preenchimento e borda, projetos `.glsketch`, desfazer/refazer e exportação Python/OpenGL
-- Sincronização cena ↔ código com **parser AST controlado** e diagnósticos
-- Preview GLUT isolado e pacote portátil para Windows
-- **v1.3.0:** melhorias de ferramentas, experiência desktop e distribuição
-
-🔗 [Repositório](https://github.com/Soturine/glsketch-studio) • [Release v1.3.0 / executável Windows](https://github.com/Soturine/glsketch-studio/releases/tag/v1.3.0)
-
----
-
-## 🧪 Qualidade de software e ferramentas para agentes
 
 ### 🛡️ Assertiva — Adaptive Test Intelligence & Assurance
 
-[![Release](https://img.shields.io/github/v/release/Soturine/Assertiva?sort=semver&style=flat-square&label=release)](https://github.com/Soturine/Assertiva/releases)
-[![CI](https://github.com/Soturine/Assertiva/actions/workflows/ci.yml/badge.svg)](https://github.com/Soturine/Assertiva/actions/workflows/ci.yml)
-[![License](https://img.shields.io/badge/license-Apache--2.0-2ea44f?style=flat-square)](https://github.com/Soturine/Assertiva/blob/main/LICENSE)
+[![Release](https://img.shields.io/badge/release-v1.10.0-2ea44f?style=flat-square)](https://github.com/Soturine/Assertiva/releases/tag/v1.10.0) [![CI](https://github.com/Soturine/Assertiva/actions/workflows/ci.yml/badge.svg)](https://github.com/Soturine/Assertiva/actions/workflows/ci.yml)
 
-Ferramenta Python e Agent Skill que **audita a qualidade da evidência dos testes**, indo além do resultado verde da suíte.
+Agent Skill e CLI Python para descobrir se os testes realmente detectam defeitos, selecionar execuções relevantes e melhorar a qualidade da evidência, em vez de confiar apenas em uma suíte verde.
 
-- **AUDIT / SELECT / RUN / DIAGNOSE / VERIFY:** auditoria, seleção adaptativa, execução e investigação de falhas
-- Verificação de **oráculos, regressões, escopo real de CI e testes de mutação** conforme adaptadores disponíveis
-- Auditoria **estática por padrão**; execução de testes somente quando solicitada, em cópia descartável do projeto, usando as permissões do usuário (não é sandbox)
-- **v0.10.1:** correções baseadas em dogfood real e testes de regressão; distribuída por GitHub Release, **não pelo PyPI**
+- Auditoria estática, análise de oráculos, seleção por mudanças, diagnóstico, mutação e melhoria com aprovação humana.
+- Suporte poliglota com capacidades diferentes por adaptador: Python, JS/TS, Java, Go, .NET, Rust, PHP, Ruby, C/C++ e outros runners.
+- A 1.10.0 amplia execução, leitura, seleção e mutação; inclui race detector e fuzzing em Go sob demanda. Execução opt-in em cópia descartável (não é sandbox).
 
-🔗 [Repositório](https://github.com/Soturine/Assertiva) • [Release v0.10.1](https://github.com/Soturine/Assertiva/releases/tag/v0.10.1) • [Exemplo de evidência](https://github.com/Soturine/Assertiva/blob/main/docs/PROOF_OF_PROTECTION.md)
+🔗 [Repositório](https://github.com/Soturine/Assertiva) · [Site](https://soturine.github.io/Assertiva/) · [Demonstração de proteção](https://github.com/Soturine/Assertiva/blob/main/docs/PROOF_OF_PROTECTION.md) · [Roadmap](https://github.com/Soturine/Assertiva/blob/main/ROADMAP.md)
 
 ---
 
-### 📋 Product Backlog Designer (PBD) — Backlogs rastreáveis a partir de requisitos
+### 🚆 SotuRail — Contexto, contratos e evidências para agentes de IA
 
-[![Release](https://img.shields.io/github/v/release/Soturine/product-backlog-designer?sort=semver&style=flat-square&label=release)](https://github.com/Soturine/product-backlog-designer/releases)
-[![License](https://img.shields.io/badge/license-Apache--2.0-2ea44f?style=flat-square)](https://github.com/Soturine/product-backlog-designer/blob/main/LICENSE)
+[![Release](https://img.shields.io/badge/release-v2.1.0-2ea44f?style=flat-square)](https://github.com/Soturine/soturail/releases/tag/v2.1.0) [![CI](https://github.com/Soturine/soturail/actions/workflows/ci.yml/badge.svg)](https://github.com/Soturine/soturail/actions/workflows/ci.yml) [![npm](https://img.shields.io/npm/v/soturail?style=flat-square)](https://www.npmjs.com/package/soturail)
 
-Agent Skill e runtime determinístico em Python para **transformar requisitos e documentos em backlogs de produto rastreáveis, revisáveis e acionáveis**.
+Control plane de engenharia **local-first**, para verificar se o contexto, o escopo e as evidências de uma mudança ainda são válidos.
 
-- Geração, auditoria, comparação, refinamento e evolução de **Épicos, Features, User Stories, critérios de aceitação, Tasks e dependências**, com rastreabilidade às fontes
-- Planejamento de sprints por capacidade, responsáveis e dependências, com identificação de dúvidas bloqueantes e prontidão para desenvolvimento
-- Arquitetura **agent-first, local-first e runtime-verified**, com 18 gates de qualidade, revisão semântica e evidências explícitas de limites
-- Relatório HTML offline em PT-BR/EN/ES, exportação JSON/Markdown/CSV/XLSX e pacote local para Azure DevOps; **publicação apenas simulada (mock), sem integração live com Azure DevOps ou Jira**
-- Handoff para o **Functional Test Designer (FTD)**, com mapeamento dos casos de teste aos IDs do backlog
-- **v0.9.0:** release inicial com qualificação condicional e limitações documentadas; não garante cobertura semântica integral dos requisitos
+- CLI TypeScript/Node.js, MCP, Skills para diferentes agentes, identidade de workspace, seleção de contexto, contratos e readiness gates.
+- Registra checks com logs, digests, proveniência, freshness e recibos vinculados ao estado do código.
+- A 2.1.0 conecta especificações, perguntas pendentes, decisões e resultados pós-entrega; publicada no npm. Não é outro agente nem sandbox.
 
-🔗 [Repositório](https://github.com/Soturine/product-backlog-designer) • [Release v0.9.0](https://github.com/Soturine/product-backlog-designer/releases/tag/v0.9.0) • [Guia PT-BR](https://github.com/Soturine/product-backlog-designer/blob/main/README.pt-BR.md) • [Exemplos de relatórios](https://github.com/Soturine/product-backlog-designer/tree/main/examples/reports) • [Evidências](https://github.com/Soturine/product-backlog-designer/blob/main/docs/evidence/v0.9.0.md)
+🔗 [Repositório](https://github.com/Soturine/soturail) · [Site](https://soturine.github.io/soturail/pt/) · [npm](https://www.npmjs.com/package/soturail) · [Roadmap](https://github.com/Soturine/soturail/blob/main/ROADMAP.md)
 
 ---
 
-### 🧪 Functional Test Designer — Casos de teste funcionais rastreáveis
+## 🧪 Ecossistema de qualidade e agentes
 
-[![Release](https://img.shields.io/github/v/release/Soturine/functional-test-designer?sort=semver&style=flat-square&label=release)](https://github.com/Soturine/functional-test-designer/releases)
-[![Tests](https://github.com/Soturine/functional-test-designer/actions/workflows/tests.yml/badge.svg)](https://github.com/Soturine/functional-test-designer/actions/workflows/tests.yml)
+**Requisitos → PBD (backlog) → FTD (casos de teste) → FTE (execução e evidências).** Assertiva complementa o fluxo com auditoria da qualidade dos testes; SotuRail provê contexto e contratos verificáveis. São ferramentas independentes, com integrações onde qualificadas, não uma plataforma única obrigatória.
 
-Agent Skill para criar **casos de teste com origem verificável em requisitos, documentos e código selecionado**.
+### 📋 Product Backlog Designer (PBD)
 
-- Casos em **JSON canônico**, relatórios **Markdown/HTML**, cobertura, rastreabilidade, Questions e Findings
-- **Expected Results** ancorados em fontes; dúvidas não viram expectativas inventadas
-- Revisão incremental por decisões/ADRs e cenários adversariais opcionais
-- Integração com **Azure DevOps**: preparação local separada da publicação externa, que exige aprovação explícita
+[![Release](https://img.shields.io/badge/release-v0.10.0-2ea44f?style=flat-square)](https://github.com/Soturine/product-backlog-designer/releases/tag/v0.10.0)
 
-🔗 [Repositório](https://github.com/Soturine/functional-test-designer) • [Release v2.5.0](https://github.com/Soturine/functional-test-designer/releases/tag/v2.5.0) • [Guia PT-BR](https://github.com/Soturine/functional-test-designer/blob/main/README.pt-BR.md)
+Agent Skill e runtime Python para converter fontes de requisitos em **backlogs rastreáveis**, com planejamento, auditoria e evolução.
 
----
+- Épicos, features, histórias, critérios de aceitação, tasks, dependências e perguntas bloqueantes; 18 gates de qualidade.
+- A 0.10.0 preserva IDs e decisões nas auditorias, exclui trabalho bloqueado de sprints e liga resultados FTD/FTE às histórias de origem.
+- Relatórios HTML offline e exportações estruturadas; Azure DevOps em mock, sem integração live com Jira ou Azure.
 
-### ✍️ VozNativa — Reescrita contextual em português brasileiro
-
-[![Pré-release](https://img.shields.io/badge/pr%C3%A9--release-v0.8.0.dev0-blue?style=flat-square)](https://github.com/Soturine/VozNativa/releases/tag/v0.8.0.dev0)
-[![CI](https://github.com/Soturine/VozNativa/actions/workflows/ci.yml/badge.svg)](https://github.com/Soturine/VozNativa/actions/workflows/ci.yml)
-
-Engine e Agent Skill em Python para **adaptar textos em PT-BR à voz, ao contexto e ao público**, com checagens explícitas para reduzir alterações indevidas de fatos e restrições.
-
-- **Semantic Ledger e gates determinísticos** para sinalizar alterações de números, datas, negações, modalidade e outras restrições; a aprovação semântica exige avaliação adicional
-- Planner, reescrita contextual, suporte a documentos longos e comparação das candidatas
-- Registro de corpora, experimentos reproduzíveis e avaliações com separação de dados
-- **v0.8.0.dev0 é pré-release:** sem publicação estável no PyPI; gate determinístico não prova equivalência semântica por si só
-
-🔗 [Repositório](https://github.com/Soturine/VozNativa) • [Pré-release](https://github.com/Soturine/VozNativa/releases/tag/v0.8.0.dev0)
+🔗 [Repositório](https://github.com/Soturine/product-backlog-designer) · [Site](https://soturine.github.io/product-backlog-designer/pt/) · [Relatório real](https://soturine.github.io/product-backlog-designer/example/report.html) · [Roadmap](https://github.com/Soturine/product-backlog-designer/blob/main/docs/roadmap.md)
 
 ---
 
-### 🔍 QE Engineering Skill — Engenharia de qualidade baseada em evidências
+### 🧪 Functional Test Designer (FTD)
 
-[![Repository](https://img.shields.io/badge/status-desenvolvimento-555?style=flat-square)](https://github.com/Soturine/qe-engineering-skill)
+[![Release](https://img.shields.io/badge/release-v2.10.0-2ea44f?style=flat-square)](https://github.com/Soturine/functional-test-designer/releases/tag/v2.10.0) [![Tests](https://github.com/Soturine/functional-test-designer/actions/workflows/tests.yml/badge.svg)](https://github.com/Soturine/functional-test-designer/actions/workflows/tests.yml)
 
-Agent Skill de **Quality Engineering manual-first** voltada à descoberta de requisitos, riscos, evidências e desenho de testes.
+Agent Skill para projetar **casos de teste funcionais executáveis e rastreáveis** a requisitos, documentos e código selecionado.
 
-- Inventário de fontes, proveniência, avaliação de oráculos e revisão de ativos de QA existentes
-- Uso em sistemas web, APIs, dados, mobile, IoT e automação, com decisões de confiança explícitas
-- Base de código e testes disponíveis; **sem release publicada**
+- JSON canônico, cobertura, Expected Results com fonte, dúvidas, Findings, procedimentos, oito gates e 17 dimensões de expansão.
+- A 2.10.0 particiona grandes portfólios por dependências, melhora o inventário de regras e oferece relatório HTML offline mais legível.
+- Handoff compatível com FTE e integração de preparação para Azure DevOps; portfólio de 300 specs qualificado mecanicamente, não semanticamente por um modelo de ponta a ponta.
 
-🔗 [Repositório](https://github.com/Soturine/qe-engineering-skill)
+🔗 [Repositório](https://github.com/Soturine/functional-test-designer) · [Site](https://soturine.github.io/functional-test-designer/pt/) · [Relatório real](https://soturine.github.io/functional-test-designer/example/report.html) · [Roadmap](https://github.com/Soturine/functional-test-designer/blob/main/docs/roadmap/next-version.md)
 
 ---
 
-## ⚙️ Engenharia aplicada
+### ▶️ Functional Test Executor (FTE)
+
+[![Release](https://img.shields.io/badge/release-v0.3.0-2ea44f?style=flat-square)](https://github.com/Soturine/functional-test-executor/releases/tag/v0.3.0)
+
+Agent Skill para executar casos aprovados, preservar evidências e distinguir **falha do produto, falha da automação e caso de teste desatualizado**.
+
+- Planejamento e fechamento de execução, automação Playwright para web/API e revisão das evidências, com resultado inconclusivo quando a prova não basta.
+- A 0.3.0 reaproveita revisões válidas, integra FTD/PBD, melhora relatórios e evita repetição de ações com efeito incerto.
+- Qualificação local em aplicações sintéticas; publicação de PASS/FAIL no Azure DevOps ainda bloqueada e mobile/IoT apenas em procedimentos.
+
+🔗 [Repositório](https://github.com/Soturine/functional-test-executor) · [Site](https://soturine.github.io/functional-test-executor/pt/) · [Relatório real](https://soturine.github.io/functional-test-executor/example/report.html) · [Roadmap](https://github.com/Soturine/functional-test-executor/blob/main/docs/roadmap.md)
+
+---
+
+### ✍️ VozNativa — Escrita contextual em português brasileiro
+
+[![Pré-release](https://img.shields.io/badge/pr%C3%A9--release-v0.110.0rc1-d97706?style=flat-square)](https://github.com/Soturine/VozNativa/releases/tag/v0.110.0rc1) [![CI](https://github.com/Soturine/VozNativa/actions/workflows/ci.yml/badge.svg)](https://github.com/Soturine/VozNativa/actions/workflows/ci.yml)
+
+Engine Python e Agent Skill que revisa e adapta textos à voz, ao gênero, ao público e à variedade linguística, com guardas para preservar fatos e restrições.
+
+- Modos de preservação, revisão, correção, polimento, adaptação e criação com fontes; suporte a documentos longos e Word em cópia.
+- Semantic Ledger, voz por canal, contexto histórico/regional, corpus com proveniência e avaliações reproduzíveis.
+- A v0.110.0rc1 introduz a página de revisão cega; ainda é candidata, aguardando avaliação humana e holdout independente para 1.0. Um gate determinístico não prova equivalência semântica.
+
+🔗 [Repositório](https://github.com/Soturine/VozNativa) · [Site](https://soturine.github.io/VozNativa/) · [Roadmap](https://github.com/Soturine/VozNativa/blob/main/ROADMAP.md)
+
+---
+
+### 🔍 QE Engineering Skill — histórico
+
+Primeira Agent Skill de engenharia de qualidade baseada em evidências. Hoje é uma **prévia técnica legada**, preservada para consulta; o desenvolvimento de novas funcionalidades segue nos projetos especializados acima.
+
+🔗 [Repositório](https://github.com/Soturine/qe-engineering-skill) · [Lições aprendidas](https://github.com/Soturine/qe-engineering-skill/blob/main/docs/LESSONS_LEARNED.md)
+
+---
+
+## 🎨 Produtos, computação gráfica e engenharia aplicada
+
+### 🏟️ Morumbi360 — Exploração espacial 3D/2D
+
+[![CI](https://github.com/Soturine/Morumbi360/actions/workflows/ci.yml/badge.svg)](https://github.com/Soturine/Morumbi360/actions/workflows/ci.yml) ![Status](https://img.shields.io/badge/candidata-0.2.0--rc.1-d97706?style=flat-square)
+
+Aplicação independente, não oficial, para explorar o estádio, comparar lugares e estimar vista, sol e sombra no horário de um jogo.
+
+- React/TypeScript, Three.js, motor espacial reutilizável, LiDAR GeoSampa e OpenStreetMap.
+- Órbita 3D, visão na altura dos olhos, planta 2D, raycasting, mapas de sombra, comparação e recomendação explicável com incerteza.
+- Candidata 0.2.0-rc.1 sem GitHub Release; otimizações registradas de abertura e GPU integrada; geometria e numeração parcial/estimada, não um mapa oficial.
+
+🔗 [Repositório](https://github.com/Soturine/Morumbi360) · [Demo](https://soturine.github.io/Morumbi360/) · [Roadmap](https://github.com/Soturine/Morumbi360/blob/main/docs/roadmap.md)
+
+---
+
+### 🎵 LyriTTY — Letras sincronizadas no terminal e em vídeo
+
+[![Pré-release](https://img.shields.io/badge/pr%C3%A9--release-v0.6.0--rc.2-d97706?style=flat-square)](https://github.com/Soturine/LyriTTY/releases/tag/v0.6.0-rc.2)
+
+Ferramenta local para transformar músicas e letras que o usuário pode utilizar em experiências de digitação sincronizada no terminal, no Studio desktop ou em vídeos.
+
+- Python, CLI, edição de tempo por linha/palavra, waveform, temas, modo Film para VS Code, integração com OBS e exportação via FFmpeg.
+- Editor web sem upload e pacote Windows portátil; RC2 corrige recuperação de projetos, sincronização e exportação.
+- Validação em outras plataformas, instalação limpa e revisão independente permanecem no roadmap.
+
+🔗 [Repositório](https://github.com/Soturine/LyriTTY) · [Demo web](https://soturine.github.io/LyriTTY/) · [Guia](https://github.com/Soturine/LyriTTY/blob/main/docs/guide/user-guide.md) · [Roadmap](https://github.com/Soturine/LyriTTY/blob/main/docs/product/roadmap.md)
+
+---
 
 ### 📱 ReplicaScan — Scanner Android local-first
 
-[![Release](https://img.shields.io/github/v/release/Soturine/replicascan?sort=semver&style=flat-square&label=release)](https://github.com/Soturine/replicascan/releases)
-[![Android CI](https://github.com/Soturine/replicascan/actions/workflows/android-ci.yml/badge.svg)](https://github.com/Soturine/replicascan/actions/workflows/android-ci.yml)
+[![Release](https://img.shields.io/badge/release-v0.4.0-2ea44f?style=flat-square)](https://github.com/Soturine/replicascan/releases/tag/v0.4.0) [![Android CI](https://github.com/Soturine/replicascan/actions/workflows/android-ci.yml/badge.svg)](https://github.com/Soturine/replicascan/actions/workflows/android-ci.yml)
 
-Aplicativo Android *local-first* para digitalizar documentos, reconhecer texto no dispositivo e exportar arquivos pesquisáveis.
+Digitalização de documentos com OCR no aparelho e organização local, sem necessidade de enviar os arquivos para a nuvem.
 
-- **ML Kit Document Scanner** como fluxo de captura, com detecção de bordas e revisão multipágina
-- OCR local, organização e busca, **PDF pesquisável**, JPG e PNG
-- **Kotlin + Jetpack Compose + Material 3**, persistência local e experiência multilíngue
-- **v0.4.0** é a última release publicada; **v0.4.1 permanece em desenvolvimento**, com redesign e melhorias de revisão/exportação ainda em qualificação
+- Kotlin, Compose, ML Kit Document Scanner, revisão multipágina, filtros, PDF pesquisável, JPG/PNG, Room FTS e 12 idiomas.
+- A 0.4.0 é release de avaliação; 0.4.1 segue em desenvolvimento com redesign e QA físico pendentes.
 
-🔗 [Repositório](https://github.com/Soturine/replicascan) • [Release v0.4.0](https://github.com/Soturine/replicascan/releases/tag/v0.4.0) • [Site](https://soturine.github.io/replicascan/)
+🔗 [Repositório](https://github.com/Soturine/replicascan) · [Site](https://soturine.github.io/replicascan/) · [Roadmap](https://github.com/Soturine/replicascan/blob/main/ROADMAP.md)
+
+---
+
+### 🎨 GLSketch Studio — Editor visual OpenGL
+
+[![Release](https://img.shields.io/badge/release-v1.3.0-2ea44f?style=flat-square)](https://github.com/Soturine/glsketch-studio/releases/tag/v1.3.0)
+
+Editor desktop 2D com sincronização **bidirecional entre desenho e código Python/PyOpenGL**.
+
+- Canvas QOpenGLWidget, ferramentas de desenho, seleção, camadas, transformação de vértices, desfazer/refazer e projetos .glsketch.
+- Parser AST controlado, exportação OpenGL, preview GLUT isolado e pacote portátil Windows.
+
+🔗 [Repositório](https://github.com/Soturine/glsketch-studio) · [Executável Windows](https://github.com/Soturine/glsketch-studio/releases/tag/v1.3.0) · [Roadmap](https://github.com/Soturine/glsketch-studio/blob/main/docs/roadmap.md)
+
+---
+
+### 🏎️ Soturine's Chaos Randomizer — Mod para BeamNG.drive
+
+[![Pré-release](https://img.shields.io/badge/pr%C3%A9--release-v0.9.0-d97706?style=flat-square)](https://github.com/Soturine/beamng-soturine-chaos-randomizer/releases/tag/v0.9.0)
+
+Mod Lua experimental de randomização de veículos, garagem com Vehicle DNA, seeds reproduzíveis e eventos com múltiplos carros e IA.
+
+- A 0.9.0 redesenha a interface, introduz formações visuais, modo compacto e 12 idiomas; reduz o tempo de leitura e gravação de partes.
+- 24 cenários headless passaram no jogo 0.41 com o pacote exato; 18 testes presenciais em jogo ainda pendentes, sem afirmar compatibilidade online.
+
+🔗 [Repositório](https://github.com/Soturine/beamng-soturine-chaos-randomizer) · [Site](https://soturine.github.io/beamng-soturine-chaos-randomizer/) · [Roadmap](https://github.com/Soturine/beamng-soturine-chaos-randomizer/blob/main/ROADMAP.md)
+
+---
+
+### 🛍️ Mora — Vitrines digitais para comércio de moda
+
+Duas aplicações web responsivas para descoberta de produtos, filtros, seleção de tamanhos e sacola com encaminhamento ao WhatsApp, sem checkout online.
+
+- **Mora Modas Masculina:** catálogo, montagem de kits e experiência mobile. [Repositório](https://github.com/Soturine/moramasculina) · [Demo](https://soturine.github.io/moramasculina/)
+- **Mora Moda Feminina e Infantil:** navegação por departamentos, catálogo, seleção e integração de leitura de estoque. [Repositório](https://github.com/Soturine/morafeminina) · [Demo](https://soturine.github.io/morafeminina/)
+- As vitrines têm modo de catálogo demonstrativo e integração de estoque por API testada localmente, com dados fictícios; a integração de produção não está ativa.
+
+---
+
+## 🔬 Pesquisa e evidências públicas
+
+**[DrawLab Evidence](https://github.com/Soturine/drawlab-evidence)** — repositório público de evidências de um experimento estatístico prospectivo, com protocolo pré-registrado, registros versionados e verificador em Python. Sem alegação de capacidade preditiva ou recomendação de apostas. O último estado operacional publicado está bloqueado; não representa qualificação científica concluída. [Contrato](https://github.com/Soturine/drawlab-evidence/blob/main/CONTRACT.md)
+
+---
+
+## 🎓 Projetos acadêmicos — Engenharia da Computação
+
+### 🏭 LFAM Automation — Automação industrial e SCADA
+
+[![Release](https://img.shields.io/badge/release-v1.0.0-2ea44f?style=flat-square)](https://github.com/Soturine/lfam-automation/releases/tag/v1.0.0)
+
+Projeto acadêmico de Automação Industrial para supervisão e controle de uma extrusora de impressão 3D de grande formato, com planta simulada.
+
+- Ladder real em CODESYS Control Win: 15 redes, seis PIDs, temporizadores, falhas travadas e reset condicionado.
+- SCADA React responsivo, backend FastAPI, OPC UA criptografado e modo demonstração; 65 verificações documentadas no CLP virtual.
+- Não controla máquina física e não constitui sistema de segurança certificado.
+
+🔗 [Repositório](https://github.com/Soturine/lfam-automation) · [Guia](https://github.com/Soturine/lfam-automation/blob/main/docs/guias/INICIO_RAPIDO.md) · [Ladder](https://github.com/Soturine/lfam-automation/blob/main/docs/entender/LADDER.md)
 
 ---
 
 ### 🧓 Sistema IoT de Detecção de Quedas
 
-[![Release](https://img.shields.io/github/v/release/Soturine/iot-fall-monitor?sort=semver&style=flat-square&label=release)](https://github.com/Soturine/iot-fall-monitor/releases)
+[![Release](https://img.shields.io/badge/release-v0.9.0-2ea44f?style=flat-square)](https://github.com/Soturine/iot-fall-monitor/releases/tag/v0.9.0)
 
-Projeto acadêmico full stack que integra **ESP32 + MPU6050**, MQTT, Node.js, MySQL, Socket.IO e React para monitorar quedas, imobilidade e telemetria com evidência física de bancada.
+Projeto acadêmico de IoT full stack que conecta ESP32/MPU6050, MQTT, backend Node.js/MySQL e dashboard React/Socket.IO.
 
-- Detecção local conservadora com impacto, mudança de orientação e imobilidade antes de confirmar uma queda
-- Pareamento de dispositivos, organizações, pacientes, papéis e histórico de vínculos em dashboard multi-tenant
-- Eventos MQTT críticos com identidade, fila local, deduplicação, correlação e evidência estruturada no backend
-- Telemetria em tempo real, alertas, diagnóstico operacional, modos Normal/Demo e calibração experimental de bateria por tempo
-- Release v0.9.0 documentada com ESP32 real, MQTT, backend e frontend operando, além de suites unitárias, integração e ingestão MQTT
+- Detecção conservadora de quedas, eventos críticos com identidade e deduplicação, telemetria, alertas e gestão multi-tenant.
+- Release 0.9.0 inclui demonstração acadêmica controlada e evidência de bancada; não é validação clínica.
 
 🔗 [Repositório](https://github.com/Soturine/iot-fall-monitor)
 
 ---
 
-### 🏎️ Soturine's Chaos Randomizer — Mod experimental para BeamNG.drive
-
-[![Pré-release](https://img.shields.io/github/v/release/Soturine/beamng-soturine-chaos-randomizer?include_prereleases&sort=semver&style=flat-square&label=prerelease)](https://github.com/Soturine/beamng-soturine-chaos-randomizer/releases)
-[![License](https://img.shields.io/badge/license-Apache--2.0-2ea44f?style=flat-square)](https://github.com/Soturine/beamng-soturine-chaos-randomizer/blob/main/LICENSE)
-
-Mod Lua experimental de randomização determinística de veículos, **Vehicle DNA** e eventos de múltiplos carros.
-
-- Modos **Random Car, Scramble e Full Random** com seeds, rollback e diagnóstico
-- Garagem local, captura/restauração de Vehicle DNA e exportação/importação controlada
-- Eventos, gerenciamento de competidores, presets de IA e **rota gravada**
-- **v0.7.12** é pré-release experimental voltada ao BeamNG 0.40.4 (mínimo 0.39)
-- Testes automatizados realizados; **18 casos de validação presencial no jogo ainda pendentes** na publicação da v0.7.12
-
-🔗 [Repositório](https://github.com/Soturine/beamng-soturine-chaos-randomizer) • [Pré-release v0.7.12](https://github.com/Soturine/beamng-soturine-chaos-randomizer/releases/tag/v0.7.12)
-
----
-
-## 🎓 Projetos acadêmicos selecionados
-
 | Projeto | O que demonstra | Tecnologias |
 | --- | --- | --- |
-| [**Biblioteca Geek Fullstack**](https://github.com/Soturine/biblioteca-geek-fullstack) | Autenticação, autorização, CRUD, reservas, logs, relatórios e arquitetura em camadas | Node.js, Express, MySQL, MongoDB, JWT, Bootstrap |
-| [**Vale dos Causos**](https://github.com/Soturine/fazenda-inteligente-cbr) | Jogo web 2D com assistente agrícola baseado em Raciocínio Baseado em Casos | TypeScript, Vite, Phaser 3, CBR |
-| [**PetBot**](https://github.com/Soturine/petbot-prolog-ia) | Sistema especialista explicável com regras, score, alertas, vetos e testes | SWI-Prolog |
-| [**Robô Sumô ESP32**](https://github.com/Soturine/esp32-sumo-robot) | Robótica móvel, sensores, PWM, borda, busca e ataque | C, ESP-IDF, PlatformIO, ESP32 |
-| [**Robô Seguidor de Linha**](https://github.com/Soturine/esp32-line-follower-robot) | Controle discreto, filtros de leitura e presets de resposta | C, ESP-IDF, PlatformIO, ESP32 |
+| [**Biblioteca Geek Fullstack**](https://github.com/Soturine/biblioteca-geek-fullstack) | Gestão de biblioteca, autenticação, reservas, logs, relatórios e arquitetura em camadas | Node.js, Express, MySQL, MongoDB, JWT |
+| [**Vale dos Casos**](https://github.com/Soturine/fazenda-inteligente-cbr) | Jogo web 2D com assistente agrícola baseado em raciocínio por casos | TypeScript, Vite, Phaser 3, CBR |
+| [**PetBot**](https://github.com/Soturine/petbot-prolog-ia) | Sistema especialista explicável, regras, score, alertas e vetos | SWI-Prolog |
+| [**Robô Sumô ESP32**](https://github.com/Soturine/esp32-sumo-robot) | Robótica móvel, sensores, PWM, borda, busca e ataque | C, ESP-IDF, PlatformIO |
+| [**Robô Seguidor de Linha**](https://github.com/Soturine/esp32-line-follower-robot) | Controle discreto, sensores, leitura e resposta | C, ESP-IDF, PlatformIO |
 
 ---
 
 ## 🛠️ Tecnologias e competências
 
-**Backend e dados:** Python, Django, FastAPI, Node.js, PostgreSQL, MySQL e SQLite.
-
-**Frontend e mobile:** TypeScript, React, Kotlin e Jetpack Compose.
-
-**Qualidade e entrega:** pytest, Playwright, Docker, GitHub Actions, Azure DevOps e análise de código.
-
-**IoT e desktop:** C/C++, ESP32, MQTT, Node-RED, PySide6 e OpenGL.
-
-*Tecnologias e ferramentas são utilizadas em diferentes níveis conforme a experiência e cada projeto.*
+**Backend e dados:** Python, Django, FastAPI, Node.js, PostgreSQL, MySQL, SQLite.  
+**Frontend, mobile e gráficos:** TypeScript, React, Kotlin, Jetpack Compose, Three.js, OpenGL/PySide6.  
+**QA e entrega:** pytest, Playwright, Docker, GitHub Actions, Azure DevOps, análise estática e testes de mutação.  
+**IoT e automação:** C/C++, ESP32, MQTT, Node-RED, Ladder/CODESYS, OPC UA.
 
 ---
 
 ## ✅ Princípios de desenvolvimento
 
-- **Local-first e privacidade**, reduzindo dependências externas desnecessárias
-- **IA como apoio**, com regras determinísticas quando críticas, structured output, revisão humana, fallback e rastreabilidade
-- **Evidências antes de claims**, diferenciando o que foi testado, inferido, bloqueado ou ainda está pendente
-- **Segurança proporcional ao domínio**, com autorização, gestão de secrets, supply chain e threat modeling quando aplicáveis
-- **Arquitetura clara e testes úteis**, com integração/E2E e validação real quando o comportamento depende de hardware ou runtime externo
-- **Entrega reproduzível**, com CI/CD, artefatos versionados, checksums, SBOM/proveniência e documentação de limites
-- **Automação responsável**, sem spam, auto-apply, bypass ou ações críticas sem confirmação
+- **Evidência antes de afirmação:** resultados reproduzíveis, limites documentados e distinção entre testado, pendente e bloqueado.
+- **IA como apoio:** decisões críticas por regras verificáveis e aprovação humana, com privacidade e segurança proporcionais ao risco.
+- **Evolução com qualidade:** requisitos rastreáveis, arquitetura clara, testes úteis, refatoração segura, releases e documentação.
 
 ---
 
