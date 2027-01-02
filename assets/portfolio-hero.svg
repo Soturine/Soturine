@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="192" viewBox="0 0 960 192" role="img" aria-labelledby="title desc">
+<title id="title">Soturine</title><desc id="desc">Identidade visual com raposa geométrica e trilhas de circuitos.</desc>
+<defs>
+  <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0b1221"/><stop offset=".58" stop-color="#111d32"/><stop offset="1" stop-color="#261d39"/></linearGradient>
+  <linearGradient id="amber" x2="1" y2="1"><stop stop-color="#ffd4a4"/><stop offset=".5" stop-color="#f89a54"/><stop offset="1" stop-color="#e56d65"/></linearGradient>
+  <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#a8c0e3" stroke-opacity=".055"/></pattern>
+  <radialGradient id="glow"><stop stop-color="#f89a54" stop-opacity=".18"/><stop offset="1" stop-color="#f89a54" stop-opacity="0"/></radialGradient>
+  <clipPath id="clip"><rect x="1" y="1" width="958" height="190" rx="18"/></clipPath>
+</defs>
+<style>
+  .trace{fill:none;stroke:#87a8df;stroke-opacity:.22;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+  .signal{fill:none;stroke:#fca66d;stroke-width:2.5;stroke-linecap:round;stroke-dasharray:12 460;animation:flow 7s linear 2;opacity:.75}
+  @keyframes flow{from{stroke-dashoffset:0}to{stroke-dashoffset:-472}}
+  @media(prefers-reduced-motion:reduce){.signal{animation:none;opacity:0}}
+</style>
+<g clip-path="url(#clip)">
+  <rect width="960" height="192" fill="url(#bg)"/><rect width="960" height="192" fill="url(#grid)"/>
+  <ellipse cx="775" cy="94" rx="190" ry="145" fill="url(#glow)"/>
+  <g class="trace"><path d="M0 26H46L76 56H111"/><path d="M0 166H87L115 138H168"/><path d="M174 192v-27h60l28-28"/><path d="M960 25h-65l-37 37h-63"/><path d="M960 166h-88l-40-40h-58"/><path d="M698 0v25h-32l-26 26"/><path d="M953 95h-67l-22 22h-36"/></g>
+  <path class="signal" d="M960 25h-65l-37 37h-63M960 166h-88l-40-40h-58M0 166H87L115 138H168"/>
+  <g transform="translate(72 36)">
+    <text x="0" y="48" font-family="ui-monospace,Consolas,monospace" font-size="57" font-weight="700" letter-spacing="5" fill="#f8fafc">SOTURINE</text>
+    <path d="M0 65h354" stroke="#5b7194" stroke-opacity=".7"/>
+    <text x="1" y="95" font-family="Arial,sans-serif" font-size="20" font-weight="500" fill="#d5e2f4">Software · Qualidade · Automação</text>
+  </g>
+  <g transform="translate(690 24)">
+    <circle cx="90" cy="72" r="67" fill="#0b1424" fill-opacity=".6" stroke="#9db9e5" stroke-opacity=".26"/>
+    <circle cx="90" cy="72" r="59" fill="none" stroke="#f69b63" stroke-opacity=".44" stroke-dasharray="5 8"/>
+    <path d="M48 26L76 50H104L132 26L142 88L90 127L38 88Z" fill="url(#amber)"/>
+    <path d="M48 26L76 50L52 65Z M132 26L104 50L128 65Z" fill="#462e40"/>
+    <path d="M38 88L63 70L88 91L90 127Z M142 88L117 70L92 91L90 127Z" fill="#fbe6d2"/>
+    <path d="M62 73l13 6-9 4zM118 73l-13 6 9 4zM84 101h12l-6 7z" fill="#152239"/>
+  </g>
+</g>
+<rect x="1" y="1" width="958" height="190" rx="18" fill="none" stroke="#526b91" stroke-opacity=".6" stroke-width="2"/>
+</svg>
