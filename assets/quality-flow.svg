@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="194" viewBox="0 0 820 194" role="img" aria-labelledby="title desc">
+<title id="title">Fluxo de engenharia e qualidade</title><desc id="desc">Product Backlog Designer cria o backlog, Functional Test Designer desenha os testes, Functional Test Executor executa e reúne evidências. Assertiva avalia a qualidade dos testes, SotuRail dá suporte com contratos e contexto.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#101928"/><stop offset="1" stop-color="#172338"/></linearGradient></defs>
+<style>.node{fill:#1b2b42;stroke:#57749a;stroke-width:1.2}.label{fill:#f2f7ff;font-family:Arial,sans-serif;font-size:22px;font-weight:bold}.sub{fill:#c5d5eb;font-family:Arial,sans-serif;font-size:14px}.track{stroke:#8ca6cb;stroke-width:2;fill:none}.pulse{stroke:#66e2c6;stroke-width:3;fill:none;stroke-dasharray:10 60;animation:slide 3.5s linear 3}@keyframes slide{to{stroke-dashoffset:-70}}@media(prefers-reduced-motion:reduce){.pulse{animation:none;opacity:0}}</style>
+<rect x="1" y="1" width="818" height="192" rx="12" fill="url(#bg)" stroke="#526b91"/>
+<g text-anchor="middle">
+ <rect class="node" x="22" y="23" width="234" height="75" rx="9"/><text class="label" x="139" y="53">PBD</text><text class="sub" x="139" y="77">Requisitos → backlog</text>
+ <rect class="node" x="293" y="23" width="234" height="75" rx="9"/><text class="label" x="410" y="53">FTD</text><text class="sub" x="410" y="77">Desenho de casos de teste</text>
+ <rect class="node" x="564" y="23" width="234" height="75" rx="9"/><text class="label" x="681" y="53">FTE</text><text class="sub" x="681" y="77">Execução e evidências</text>
+ <path class="track" d="M256 61H287m-8 -6l8 6-8 6M527 61h31m-8 -6l8 6-8 6"/><path class="pulse" d="M258 61H286M529 61H557"/>
+ <rect x="22" y="120" width="375" height="52" rx="8" fill="#173a38" stroke="#479d91"/><text class="label" x="209.5" y="143" style="font-size:17px">Assertiva</text><text class="sub" x="209.5" y="161">Auditoria da evidência dos testes</text>
+ <rect x="423" y="120" width="375" height="52" rx="8" fill="#2b3150" stroke="#7d8ec7"/><text class="label" x="610.5" y="143" style="font-size:17px">SotuRail</text><text class="sub" x="610.5" y="161">Contexto, contratos e verificações</text>
+</g></svg>
